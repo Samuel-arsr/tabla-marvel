@@ -1,0 +1,26 @@
+header {
+    text-align: center;
+    background-color: gray;
+    color: white
+    
+
+}
+
+.titulo {
+    color: rgb(0, 59, 102);
+    font-size: 25px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    gap: 20px;
+}
+
+.comic {
+    background-color: gray;
+    padding: 20px;
+}
